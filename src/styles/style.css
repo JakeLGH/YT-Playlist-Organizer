@@ -1,0 +1,37 @@
+p {
+    color: red;
+}
+
+.loading {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background: rgba(222, 206, 191, 0.1);
+    align-items: center;
+    z-index: 1000000;
+}
+
+.spinner-border {
+    --bs-spinner-border-width: 10px;
+    --bs-spinner-width: 100px;
+    --bs-spinner-height: 100px;
+}
+
+.row {
+    margin-left: 15px;
+    margin-right: 15px;
+}
+
+.organizerButtons > button {
+    font-size: 40px;
+    min-height: 75px;
+    min-width: 75px;
+}
+
+.collapse > .row {
+    margin-left: 50px;
+}
+
+#numSelectedBtn.active {
+    background: #e5a538;
+}
